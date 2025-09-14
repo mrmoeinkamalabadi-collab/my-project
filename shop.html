@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - AP Golmart Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="currency-selector">
+                    <span>USD USD</span>
+                    <ul class="currency-dropdown">
+                        <li><a href="currency_usd.html">USD</a></li>
+                        <li><a href="currency_eur.html">EUR</a></li>
+                        <li><a href="currency_aud.html">AUD</a></li>
+                        <li><a href="currency_gbp.html">GBP</a></li>
+                        <li><a href="currency_jpy.html">JPY</a></li>
+                    </ul>
+                </div>
+                <div class="account-links">
+                    <a href="my_account.html">My Account</a>
+                    <a href="wishlist.html">Wishlist</a>
+                    <a href="checkout.html">Check Out</a>
+                    <a href="login.html">Login</a>
+                    <a href="register.html">Register</a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container">
+                <h1 class="logo"><a href="index.html">AP Golmart</a></h1>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="shop.html">Shop</a>
+                            <div class="dropdown-content">
+                                <a href="collections.html">Collections</a>
+                                <a href="shop_sale.html">Shop Sale</a>
+                                <a href="category_fashion.html">Fashion</a>
+                                <a href="category_electronics.html">Electronics</a>
+                                <a href="category_home.html">Home & Garden</a>
+                                <a href="category_beauty.html">Beauty</a>
+                                <a href="category_gifts.html">Gifts</a>
+                                <a href="category_toys.html">Toys & Kids</a>
+                                <a href="category_sports.html">Sports & Outdoors</a>
+                                <a href="category_decor.html">Decor</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="pages.html">Pages</a>
+                            <div class="dropdown-content">
+                                <a href="about.html">About Us</a>
+                                <a href="contact.html">Contact Us</a>
+                                <a href="faq.html">FAQ</a>
+                                <a href="delivery.html">Delivery</a>
+                                <a href="returns.html">Returns</a>
+                                <a href="privacy_policy.html">Privacy Policy</a>
+                                <a href="terms_conditions.html">Terms & Conditions</a>
+                                <a href="sitemap.html">Sitemap</a>
+                            </div>
+                        </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="theme_features.html">Theme Features</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search" id="search-input">
+                        <button><i class="fa fa-search"></i></button>
+                    </div>
+                    <div class="shopping-cart" id="shopping-cart-link">
+                        <a href="cart.html">
+                            <i class="fa fa-shopping-cart"></i>
+                            Shopping cart <span id="cart-item-count">0</span> items - <span id="cart-total-price">$0.00</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="shop-all-products">
+            <div class="container">
+                <h2>Fashion & Clothing</h2>
+                <div class="category-tabs">
+                    <button class="active">Summer Dresses</button>
+                    <button>Casual Dresses</button>
+                    <button>Stylish Lace</button>
+                    <button>Stylish Stripe</button>
+                    <button>T-Shirts</button>
+                    <button>Accessories</button>
+                </div>
+                <div class="product-grid">
+                    <!-- Product Item 1 -->
+                    <div class="product-item" data-product-id="74">
+                        <a href="product_detail.html?id=74">
+                            <img src="images/73_large_2x.webp" alt="Allegra K Women Dots Print Flouncing Patchwork Dress W Waist Belt">
+                        </a>
+                        <h5>Allegra K Women Dots Print Flouncing Patchwork Dress W Waist Belt</h5>
+                        <p class="price">$76.66 <span class="old-price">$68.99</span></p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <!-- Product Item 2 -->
+                    <div class="product-item" data-product-id="68">
+                        <a href="product_detail.html?id=68">
+                            <img src="images1/58_large_2x.webp" alt="Allegra K Women Short Sleeve Stripe Drawstring Mini Tee Dresses with Pockets">
+                        </a>
+                        <h5>Allegra K Women Short Sleeve Stripe Drawstring Mini Tee Dresses with Pockets</h5>
+                        <p class="price">$67.00 <span class="old-price">$53.60</span></p>
+                        <a href="cart.html" class="button">Select options</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <!-- Product Item 3 -->
+                    <div class="product-item" data-product-id="63">
+                        <a href="product_detail.html?id=63">
+                            <img src="images1/65_compact_2x.avif" alt="Bibigirl Women's Plus Size Loose Shift Dress">
+                        </a>
+                        <h5>Bibigirl Women's Plus Size Loose Shift Dress</h5>
+                        <p class="price">$25.00 <span class="old-price">$22.50</span></p>
+                        <a href="cart.html" class="button">Select options</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <!-- Product Item 4 -->
+                    <div class="product-item" data-product-id="61">
+                        <a href="product_detail.html?id=61">
+                            <img src="images/63_large_2x.webp" alt="Ever Pretty Floral Printed Round Neckline Bow Padded Short">
+                        </a>
+                        <h5>Ever Pretty Floral Printed Round Neckline Bow Padded Short</h5>
+                        <p class="price">$54.65</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <!-- Additional products for Fashion & Clothing -->
+                    <div class="product-item" data-product-id="71">
+                        <a href="product_detail.html?id=71">
+                            <img src="images/91_large_2x.webp" alt="Women's Floral Print Casual Loose V-Neck T-Shirt">
+                        </a>
+                        <h5>Women's Floral Print Casual Loose V-Neck T-Shirt</h5>
+                        <p class="price">$35.00 <span class="old-price">$28.00</span></p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="66">
+                        <a href="product_detail.html?id=66">
+                            <img src="images1/63_large_2x.webp" alt="Women's Casual Long Sleeve Striped Shirt">
+                        </a>
+                        <h5>Women's Casual Long Sleeve Striped Shirt</h5>
+                        <p class="price">$45.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="65">
+                        <a href="product_detail.html?id=65">
+                            <img src="images/78_large_2x.webp" alt="Women's High Waist Solid Color Pleated Skirt">
+                        </a>
+                        <h5>Women's High Waist Solid Color Pleated Skirt</h5>
+                        <p class="price">$49.99 <span class="old-price">$39.99</span></p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="62">
+                        <a href="product_detail.html?id=62">
+                            <img src="images2/63_large_2x.webp" alt="Women's Elegant Off Shoulder Ruffle Dress">
+                        </a>
+                        <h5>Women's Elegant Off Shoulder Ruffle Dress</h5>
+                        <p class="price">$85.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-column">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Delivery information</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Site map</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>My Account</h4>
+                <ul>
+                    <li><a href="#">My account</a></li>
+                    <li><a href="#">Order history</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-info">
+                <h4>About us</h4>
+                <p>Lorem ipsum dolor sit amet. Claritas est etiam processus dy namic us, qui sequitur mutat ionem consuetudium lectorum. Nemo enim ipsam voluptatem quia voluptas. Duis aute irure dolor in reprehen derit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <p>MAIN OFFICE</p>
+                <p>PO Box 16122 Collins Street West Victoria 8007 Australia</p>
+                <p>+844 123 456 78 / +844 123 456 79</p>
+                <p>contact@yourcompany.com</p>
+            </div>
+            <div class="footer-column trust-badges">
+                <h4>Trust Badges</h4>
+                <img src="images/trust_badges.webp" alt="Trust Badges" style="max-width: 100%; height: auto;">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© Copyright 2025 AP Golmart. Powered by Shopify</p>
+                <div class="payment-logos">
+                    <img src="images/payment-icons.webp" alt="Payment Methods" style="height: 25px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal Structure -->
+    <div id="quickViewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-product-image" src="" alt="Product Image">
+            <h3 id="modal-product-title"></h3>
+            <p id="modal-product-price"></p>
+            <button id="modal-add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

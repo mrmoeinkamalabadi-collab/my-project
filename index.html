@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP Golmart Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="currency-selector">
+                    <span>USD USD</span>
+                    <ul class="currency-dropdown">
+                        <li><a href="currency_usd.html">USD</a></li>
+                        <li><a href="currency_eur.html">EUR</a></li>
+                        <li><a href="currency_aud.html">AUD</a></li>
+                        <li><a href="currency_gbp.html">GBP</a></li>
+                        <li><a href="currency_jpy.html">JPY</a></li>
+                    </ul>
+                </div>
+                <div class="account-links">
+                    <a href="my_account.html">My Account</a>
+                    <a href="wishlist.html">Wishlist</a>
+                    <a href="checkout.html">Check Out</a>
+                    <a href="login.html">Login</a>
+                    <a href="register.html">Register</a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container">
+                <h1 class="logo"><a href="index.html">AP Golmart</a></h1>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="shop.html">Shop</a>
+                            <div class="dropdown-content">
+                                <a href="collections.html">Collections</a>
+                                <a href="shop_sale.html">Shop Sale</a>
+                                <a href="category_fashion.html">Fashion</a>
+                                <a href="category_electronics.html">Electronics</a>
+                                <a href="category_home.html">Home & Garden</a>
+                                <a href="category_beauty.html">Beauty</a>
+                                <a href="category_gifts.html">Gifts</a>
+                                <a href="category_toys.html">Toys & Kids</a>
+                                <a href="category_sports.html">Sports & Outdoors</a>
+                                <a href="category_decor.html">Decor</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="pages.html">Pages</a>
+                            <div class="dropdown-content">
+                                <a href="about.html">About Us</a>
+                                <a href="contact.html">Contact Us</a>
+                                <a href="faq.html">FAQ</a>
+                                <a href="delivery.html">Delivery</a>
+                                <a href="returns.html">Returns</a>
+                                <a href="privacy_policy.html">Privacy Policy</a>
+                                <a href="terms_conditions.html">Terms & Conditions</a>
+                                <a href="sitemap.html">Sitemap</a>
+                            </div>
+                        </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="theme_features.html">Theme Features</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search" id="search-input">
+                        <button><i class="fa fa-search"></i></button> <!-- Search Icon -->
+                    </div>
+                    <div class="shopping-cart" id="shopping-cart-link">
+                        <a href="cart.html">
+                            <i class="fa fa-shopping-cart"></i>
+                            Shopping cart <span id="cart-item-count">0</span> items - <span id="cart-total-price">$0.00</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banners">
+            <div class="container">
+                <div class="hero-banner-item">
+                    <img src="images/63_large_2x.webp" alt="Autumn Collection 2015">
+                    <div class="banner-content">
+                        <p>Introducing</p>
+                        <h3>AUTUMN COLLECTION 2015</h3>
+                        <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis</p>
+                        <a href="collections.html" class="button">View Collections</a>
+                    </div>
+                </div>
+                <div class="hero-banner-item">
+                    <img src="images1/65_compact_2x.avif" alt="Sale off up to 50%">
+                    <div class="banner-content">
+                        <p>Introducing</p>
+                        <h3>on FRIDAY <br> SALE off UP 50%</h3>
+                        <p>Duis sed odio sit amet nibh vulputate cursus a sit amet mauris</p>
+                        <a href="shop_sale.html" class="button">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="deal-of-the-week">
+            <div class="container">
+                <h2>Deal Of The Week</h2>
+                <div class="product-grid">
+                    <div class="product-item" data-product-id="67">
+                        <a href="product_detail.html?id=67">
+                            <img src="images/227_large_2x.webp" alt="14k Girls Gold-Filled Children's Petite Beaded Edge Heart Locket Necklace, 15">
+                        </a>
+                        <h5>14k Girls Gold-Filled Children's Petite Beaded Edge Heart Locket Necklace, 15</h5>
+                        <p class="price">$41.93</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="67" data-product-name="14k Girls Gold-Filled Children's Petite Beaded Edge Heart Locket Necklace, 15" data-product-price="41.93" data-image-url="images/227_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="37">
+                        <a href="product_detail.html?id=37">
+                            <img src="images/78_large_2x.webp" alt="Acer G226HQL Bbd 21.5-inch Full HD (1920 x 1080) Widescreen Display">
+                        </a>
+                        <h5>Acer G226HQL Bbd 21.5-inch Full HD (1920 x 1080) Widescreen Display</h5>
+                        <p class="price">$227.99</p>
+                        <span class="sold-out">Sold Out</span>
+                        <a href="wishlist.html" class="button" data-product-id="37" data-product-name="Acer G226HQL Bbd 21.5-inch Full HD (1920 x 1080) Widescreen Display" data-product-price="227.99" data-image-url="images/78_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="35">
+                        <a href="product_detail.html?id=35">
+                            <img src="images/91_large_2x.webp" alt="Acer X1240 DLP 3D Projector (Black)">
+                        </a>
+                        <h5>Acer X1240 DLP 3D Projector (Black)</h5>
+                        <p class="price">$519.99</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="35" data-product-name="Acer X1240 DLP 3D Projector (Black)" data-product-price="519.99" data-image-url="images/91_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="74">
+                        <a href="product_detail.html?id=74">
+                            <img src="images/63_large_2x.webp" alt="Allegra K Women Dots Print Flouncing Patchwork Dress W Waist Belt">
+                        </a>
+                        <h5>Allegra K Women Dots Print Flouncing Patchwork Dress W Waist Belt</h5>
+                        <p class="price">$76.66 <span class="old-price">$68.99</span></p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="74" data-product-name="Allegra K Women Dots Print Flouncing Patchwork Dress W Waist Belt" data-product-price="76.66" data-image-url="images/63_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fashion-clothing">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Fashion & Clothing</h2>
+                    <ul class="category-tabs">
+                        <li><a href="category_fashion.html">Summer Dresses</a></li>
+                        <li><a href="category_fashion.html">Casual Dresses</a></li>
+                        <li><a href="category_fashion.html">Stylish Lace</a></li>
+                        <li><a href="category_fashion.html">Stylish Stripe</a></li>
+                        <li><a href="category_fashion.html">T-Shirts</a></li>
+                        <li><a href="category_fashion.html">Bikinis</a></li>
+                        <li><a href="category_fashion.html">Shoes</a></li>
+                        <li><a href="category_fashion.html">Jewelry</a></li>
+                        <li><a href="category_fashion.html">Watches</a></li>
+                        <li><a href="category_fashion.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="product-grid">
+                    <div class="product-item" data-product-id="5">
+                        <a href="product_detail.html?id=5">
+                            <img src="images/227_large_2x.webp" alt="Beautiful Women Skirts">
+                        </a>
+                        <h5>Beautiful Women Skirts</h5>
+                        <p class="price">$45.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="5" data-product-name="Beautiful Women Skirts" data-product-price="45.00" data-image-url="images/227_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="3">
+                        <a href="product_detail.html?id=3">
+                            <img src="images/78_large_2x.webp" alt="Colorful Coral Tassel">
+                        </a>
+                        <h5>Colorful Coral Tassel</h5>
+                        <p class="price">$50.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="3" data-product-name="Colorful Coral Tassel" data-product-price="50.00" data-image-url="images/78_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="2">
+                        <a href="product_detail.html?id=2">
+                            <img src="images/91_large_2x.webp" alt="Cool Design T-Shirt">
+                        </a>
+                        <h5>Cool Design T-Shirt</h5>
+                        <p class="price">$35.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="2" data-product-name="Cool Design T-Shirt" data-product-price="35.00" data-image-url="images/91_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="72">
+                        <a href="product_detail.html?id=72">
+                            <img src="images2/73_large_2x (1).webp" alt="Cute Animal Print Skirt">
+                        </a>
+                        <h5>Cute Animal Print Skirt</h5>
+                        <p class="price">$60.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="72" data-product-name="Cute Animal Print Skirt" data-product-price="60.00" data-image-url="images2/73_large_2x (1).webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="73">
+                        <a href="product_detail.html?id=73">
+                            <img src="images/73_large_2x.webp" alt="Elegant Blue Dress">
+                        </a>
+                        <h5>Elegant Blue Dress</h5>
+                        <p class="price">$90.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="73" data-product-name="Elegant Blue Dress" data-product-price="90.00" data-image-url="images/73_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="75">
+                        <a href="product_detail.html?id=75">
+                            <img src="images1/73_large_2x.webp" alt="Floral Summer Dress">
+                        </a>
+                        <h5>Floral Summer Dress</h5>
+                        <p class="price">$75.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="75" data-product-name="Floral Summer Dress" data-product-price="75.00" data-image-url="images1/73_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="7">
+                        <a href="product_detail.html?id=7">
+                            <img src="images2/71_large_2x.webp" alt="Modern Black Watch">
+                        </a>
+                        <h5>Modern Black Watch</h5>
+                        <p class="price">$120.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="7" data-product-name="Modern Black Watch" data-product-price="120.00" data-image-url="images2/71_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                    <div class="product-item" data-product-id="10">
+                        <a href="product_detail.html?id=10">
+                            <img src="images4/99_large_2x.webp" alt="Stylish Denim Jacket">
+                        </a>
+                        <h5>Stylish Denim Jacket</h5>
+                        <p class="price">$85.00</p>
+                        <a href="cart.html" class="button">Add to Cart</a>
+                        <a href="wishlist.html" class="button" data-product-id="10" data-product-name="Stylish Denim Jacket" data-product-price="85.00" data-image-url="images4/99_large_2x.webp">Add to Wishlist</a>
+                        <button class="quick-view-button">Quick View</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-posts">
+            <div class="container">
+                <h2>Read Our Blog</h2>
+                <div class="blog-grid">
+                    <div class="blog-post-item">
+                        <img src="images3/153_large_2x.webp" alt="Image for blog post 1">
+                        <h4><a href="blog.html">Blog Post Title 1</a></h4>
+                        <p class="post-meta"><span>09/27/2015</span> | <span>0 Comments</span></p>
+                        <p>Description of blog post 1...</p>
+                        <a href="blog.html" class="read-more">Read more</a>
+                    </div>
+                    <div class="blog-post-item">
+                        <img src="images5/187_large_2x.webp" alt="Image for blog post 2">
+                        <h4><a href="blog.html">Blog Post Title 2</a></h4>
+                        <p class="post-meta"><span>09/27/2015</span> | <span>0 Comments</span></p>
+                        <p>Description of blog post 2...</p>
+                        <a href="blog.html" class="read-more">Read more</a>
+                    </div>
+                    <div class="blog-post-item">
+                        <img src="images6/103_large_2x.webp" alt="Image for blog post 3">
+                        <h4><a href="blog.html">Blog Post Title 3</a></h4>
+                        <p class="post-meta"><span>09/27/2015</span> | <span>0 Comments</span></p>
+                        <p>Description of blog post 3...</p>
+                        <a href="blog.html" class="read-more">Read more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- More sections like Fashion & Clothing, Blog etc. will go here -->
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-column">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Delivery information</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Site map</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>My Account</h4>
+                <ul>
+                    <li><a href="#">My account</a></li>
+                    <li><a href="#">Order history</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-info">
+                <h4>About us</h4>
+                <p>Lorem ipsum dolor sit amet. Claritas est etiam processus dy namic us, qui sequitur mutat ionem consuetudium lectorum. Nemo enim ipsam voluptatem quia voluptas. Duis aute irure dolor in reprehen derit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <p>MAIN OFFICE</p>
+                <p>PO Box 16122 Collins Street West Victoria 8007 Australia</p>
+                <p>+844 123 456 78 / +844 123 456 79</p>
+                <p>contact@yourcompany.com</p>
+            </div>
+            <div class="footer-column trust-badges">
+                <h4>Trust Badges</h4>
+                <img src="images/trust_badges.webp" alt="Trust Badges" style="max-width: 100%; height: auto;"> <!-- Placeholder for trust badges -->
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© Copyright 2025 AP Golmart. Powered by Shopify</p>
+                <div class="payment-logos">
+                    <!-- Payment logos would go here -->
+                    <img src="images/payment-icons.webp" alt="Payment Methods" style="height: 25px;"> <!-- Updated for payment icons -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal Structure -->
+    <div id="quickViewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-product-image" src="" alt="Product Image">
+            <h3 id="modal-product-title"></h3>
+            <p id="modal-product-price"></p>
+            <button id="modal-add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

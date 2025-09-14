@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - AP Golmart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="currency-selector">
+                    <span>USD USD</span>
+                    <ul class="currency-dropdown">
+                        <li><a href="currency_usd.html">USD</a></li>
+                        <li><a href="currency_eur.html">EUR</a></li>
+                        <li><a href="currency_aud.html">AUD</a></li>
+                        <li><a href="currency_gbp.html">GBP</a></li>
+                        <li><a href="currency_jpy.html">JPY</a></li>
+                    </ul>
+                </div>
+                <div class="account-links">
+                    <a href="my_account.html">My Account</a>
+                    <a href="wishlist.html">Wishlist</a>
+                    <a href="checkout.html">Check Out</a>
+                    <a href="login.html">Login</a>
+                    <a href="register.html">Register</a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container">
+                <h1 class="logo"><a href="index.html">AP Golmart</a></h1>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="shop.html">Shop</a>
+                            <div class="dropdown-content">
+                                <a href="collections.html">Collections</a>
+                                <a href="shop_sale.html">Shop Sale</a>
+                                <a href="category_fashion.html">Fashion</a>
+                                <a href="category_electronics.html">Electronics</a>
+                                <a href="category_home.html">Home & Garden</a>
+                                <a href="category_beauty.html">Beauty</a>
+                                <a href="category_gifts.html">Gifts</a>
+                                <a href="category_toys.html">Toys & Kids</a>
+                                <a href="category_sports.html">Sports & Outdoors</a>
+                                <a href="category_decor.html">Decor</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="pages.html">Pages</a>
+                            <div class="dropdown-content">
+                                <a href="about.html">About Us</a>
+                                <a href="contact.html">Contact Us</a>
+                                <a href="faq.html">FAQ</a>
+                                <a href="delivery.html">Delivery</a>
+                                <a href="returns.html">Returns</a>
+                                <a href="privacy_policy.html">Privacy Policy</a>
+                                <a href="terms_conditions.html">Terms & Conditions</a>
+                                <a href="sitemap.html">Sitemap</a>
+                            </div>
+                        </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="theme_features.html">Theme Features</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search" id="search-input">
+                        <button><i class="fa fa-search"></i></button>
+                    </div>
+                    <div class="shopping-cart" id="shopping-cart-link">
+                        <a href="cart.html">
+                            <i class="fa fa-shopping-cart"></i>
+                            Shopping cart <span id="cart-item-count">0</span> items - <span id="cart-total-price">$0.00</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-detail-page">
+            <div class="container">
+                <div class="product-detail-content">
+                    <div class="product-image-gallery">
+                        <img id="product-main-image" src="images/227_large_2x.webp" alt="Product Image">
+                        <div class="thumbnail-images">
+                            <!-- Thumbnails will be populated by JS if multiple images exist -->
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h1 id="product-title">Product Name</h1>
+                        <p class="product-price" id="product-price">$0.00</p>
+                        <div class="product-description" id="product-description">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        </div>
+                        <div class="product-quantity-selector">
+                            <button id="decrease-quantity" class="quantity-btn">-</button>
+                            <input type="number" id="product-quantity" value="1" min="1">
+                            <button id="increase-quantity" class="quantity-btn">+</button>
+                        </div>
+                        <button id="add-to-cart-btn" class="button">Add to Cart</button>
+                        <button id="add-to-wishlist-btn" class="button secondary-button">Add to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-column">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Delivery information</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Site map</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>My Account</h4>
+                <ul>
+                    <li><a href="#">My account</a></li>
+                    <li><a href="#">Order history</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-info">
+                <h4>About us</h4>
+                <p>Lorem ipsum dolor sit amet. Claritas est etiam processus dy namic us, qui sequitur mutat ionem consuetudium lectorum. Nemo enim ipsam voluptatem quia voluptas. Duis aute irure dolor in reprehen derit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <p>MAIN OFFICE</p>
+                <p>PO Box 16122 Collins Street West Victoria 8007 Australia</p>
+                <p>+844 123 456 78 / +844 123 456 79</p>
+                <p>contact@yourcompany.com</p>
+            </div>
+            <div class="footer-column trust-badges">
+                <h4>Trust Badges</h4>
+                <img src="images/trust_badges.webp" alt="Trust Badges" style="max-width: 100%; height: auto;">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© Copyright 2025 AP Golmart. Powered by Shopify</p>
+                <div class="payment-logos">
+                    <img src="images/payment-icons.webp" alt="Payment Methods" style="height: 25px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const productId = new URLSearchParams(window.location.search).get('id');
+            const productTitleElement = document.getElementById('product-title');
+            const productPriceElement = document.getElementById('product-price');
+            const productMainImage = document.getElementById('product-main-image');
+            const productDescriptionElement = document.getElementById('product-description');
+            const productQuantityInput = document.getElementById('product-quantity');
+            const decreaseQuantityBtn = document.getElementById('decrease-quantity');
+            const increaseQuantityBtn = document.getElementById('increase-quantity');
+            const addToCartBtn = document.getElementById('add-to-cart-btn');
+
+            // This is a mock product data store. In a real application, you would fetch this from a backend.
+            const mockProducts = [
+                {
+                    id: '67',
+                    name: "14k Girls Gold-Filled Children's Petite Beaded Edge Heart Locket Necklace, 15",
+                    price: 41.93,
+                    image: "images/227_large_2x.webp",
+                    description: "A beautiful gold-filled heart locket, perfect for children."
+                },
+                {
+                    id: '37',
+                    name: "Acer G226HQL Bbd 21.5-inch Full HD (1920 x 1080) Widescreen Display",
+                    price: 227.99,
+                    image: "images/78_large_2x.webp",
+                    description: "Experience crystal-clear visuals with this Acer Full HD widescreen display."
+                },
+                {
+                    id: '35',
+                    name: "Acer X1240 DLP 3D Projector (Black)",
+                    price: 519.99,
+                    image: "images/91_large_2x.webp",
+                    description: "Bring the cinematic experience home with this DLP 3D Projector."
+                },
+                {
+                    id: '74',
+                    name: "Allegra K Women Dots Print Flouncing Patchwork Dress W Waist Belt",
+                    price: 76.66,
+                    oldPrice: 68.99,
+                    image: "images/63_large_2x.webp",
+                    description: "A stylish dots print dress with flouncing patchwork and a chic waist belt."
+                },
+                {
+                    id: '5',
+                    name: "Beautiful Women Skirts",
+                    price: 45.00,
+                    image: "images/227_large_2x.webp",
+                    description: "Elegant and beautiful skirts for various occasions."
+                },
+                {
+                    id: '3',
+                    name: "Colorful Coral Tassel",
+                    price: 50.00,
+                    image: "images/78_large_2x.webp",
+                    description: "Add a pop of color to your style with this vibrant coral tassel."
+                },
+                {
+                    id: '2',
+                    name: "Cool Design T-Shirt",
+                    price: 35.00,
+                    image: "images/91_large_2x.webp",
+                    description: "A comfortable and stylish t-shirt with a cool design."
+                },
+                {
+                    id: '72',
+                    name: "Cute Animal Print Skirt",
+                    price: 60.00,
+                    image: "images2/73_large_2x (1).webp",
+                    description: "Embrace your wild side with this cute animal print skirt."
+                },
+                {
+                    id: '73',
+                    name: "Elegant Blue Dress",
+                    price: 90.00,
+                    image: "images/73_large_2x.webp",
+                    description: "A sophisticated and elegant blue dress for special occasions."
+                },
+                {
+                    id: '75',
+                    name: "Floral Summer Dress",
+                    price: 75.00,
+                    image: "images1/73_large_2x.webp",
+                    description: "Light and airy floral dress, perfect for summer days."
+                },
+                {
+                    id: '7',
+                    name: "Modern Black Watch",
+                    price: 120.00,
+                    image: "images2/71_large_2x.webp",
+                    description: "A sleek and modern black watch to complement any outfit."
+                },
+                {
+                    id: '10',
+                    name: "Stylish Denim Jacket",
+                    price: 85.00,
+                    image: "images4/99_large_2x.webp",
+                    description: "A timeless and stylish denim jacket for everyday wear."
+                }
+            ];
+            
+            let currentProductData = null;
+
+            if (productId) {
+                currentProductData = mockProducts.find(p => p.id === productId);
+
+                if (currentProductData) {
+                    productTitleElement.textContent = currentProductData.name;
+                    productPriceElement.textContent = `$${currentProductData.price.toFixed(2)}`;
+                    productMainImage.src = currentProductData.image;
+                    productDescriptionElement.querySelector('p').textContent = currentProductData.description;
+
+                    // Handle quantity changes
+                    decreaseQuantityBtn.addEventListener('click', () => {
+                        let currentQuantity = parseInt(productQuantityInput.value);
+                        if (currentQuantity > 1) {
+                            productQuantityInput.value = currentQuantity - 1;
+                        }
+                    });
+
+                    increaseQuantityBtn.addEventListener('click', () => {
+                        let currentQuantity = parseInt(productQuantityInput.value);
+                        productQuantityInput.value = currentQuantity + 1;
+                    });
+
+                    addToCartBtn.addEventListener('click', () => {
+                        const quantity = parseInt(productQuantityInput.value);
+                        const productToAdd = { ...currentProductData, quantity: quantity };
+                        addToCart(productToAdd); // Use the global addToCart from cart.js
+                        alert(`${productToAdd.name} (x${quantity}) added to cart!`);
+                    });
+                } else {
+                    productTitleElement.textContent = 'Product Not Found';
+                    productPriceElement.textContent = '';
+                    productMainImage.src = 'images/227_large_2x.webp';
+                    productDescriptionElement.querySelector('p').textContent = 'The requested product could not be found.';
+                    addToCartBtn.disabled = true;
+                }
+            } else {
+                productTitleElement.textContent = 'No Product ID Provided';
+                productPriceElement.textContent = '';
+                productMainImage.src = 'images/227_large_2x.webp';
+                productDescriptionElement.querySelector('p').textContent = 'Please navigate to this page with a product ID.';
+                addToCartBtn.disabled = true;
+            }
+            updateCartDisplay(); // Update cart display in header
+        });
+    </script>
+</body>
+</html>
